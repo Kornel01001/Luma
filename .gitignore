@@ -1,0 +1,6 @@
+/target/
+*.pdb
+.vs/
+Thumbs.db
+Desktop.ini
+.env
